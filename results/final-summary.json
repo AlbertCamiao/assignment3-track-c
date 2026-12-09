@@ -1,0 +1,41 @@
+{
+  "manifest_sha256": "5eafd0d791f2dbbf097066b981ba4ee8a084a31845802aba93514982e64912f7",
+  "selected": "r3",
+  "rounds": {
+    "r0": {
+      "dev_accuracy": 0.25,
+      "test_accuracy": 0.3,
+      "gap_pp": -5.0,
+      "records_file": "run-63906bb0d8d2bd7f.json",
+      "elapsed_seconds": 125.22765091699694
+    },
+    "r1": {
+      "dev_accuracy": 0.25,
+      "test_accuracy": 0.2,
+      "gap_pp": 5.0,
+      "records_file": "run-869e5f106cc2909c.json",
+      "elapsed_seconds": 252.64647958300338
+    },
+    "r2": {
+      "dev_accuracy": 0.42,
+      "test_accuracy": 0.36,
+      "gap_pp": 6.0,
+      "records_file": "run-f538c948b5ed5c66.json",
+      "elapsed_seconds": 262.1705686669957
+    },
+    "r3": {
+      "dev_accuracy": 0.45,
+      "test_accuracy": 0.37,
+      "gap_pp": 8.0,
+      "records_file": "run-8d52a10860b473f7.json",
+      "elapsed_seconds": 239.893328750004
+    },
+    "r4": {
+      "dev_accuracy": 0.33,
+      "test_accuracy": 0.33,
+      "gap_pp": 0.0,
+      "records_file": "run-72641b37dc71470f.json",
+      "elapsed_seconds": 821.2311705430038
+    }
+  }
+}

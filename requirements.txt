@@ -1,0 +1,6 @@
+datasets==4.4.1
+matplotlib==3.10.7
+openai==2.9.0
+python-dotenv==1.2.1
+torch==2.9.1
+transformers==4.57.3

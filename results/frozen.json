@@ -1,0 +1,133 @@
+{
+  "selected": "r3",
+  "runtime": {
+    "device": "mps",
+    "accelerator": "arm64",
+    "dtype": "torch.float16",
+    "python": "3.13.13",
+    "packages": {
+      "torch": "2.9.1",
+      "transformers": "4.57.3",
+      "datasets": "4.4.1"
+    }
+  },
+  "revisions": {
+    "model": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "dataset": "740312add88f781978c0658806c59bc2815b9866"
+  },
+  "split_seed": 42,
+  "test_size": 100,
+  "artifacts": {
+    "r0": {
+      "config": {
+        "instruction": "Solve the following math problem. Reason step by step, then give the final numeric answer on a new line in the format '#### <answer>'.",
+        "demo_ids": []
+      },
+      "decoding": "greedy",
+      "seed": 42,
+      "batch_size": 25,
+      "max_new_tokens": 256,
+      "dev": {
+        "examples": 100,
+        "accuracy": 0.25,
+        "strict_format_rate": 0.0,
+        "mean_input_tokens": 123.49,
+        "mean_output_tokens": 245.87,
+        "mean_generations": 1.0,
+        "length_stops": 74
+      }
+    },
+    "r1": {
+      "config": {
+        "instruction": "Identify what the question asks for. Solve with a few short equations, one per line. Check that the last calculation gives the requested quantity. Avoid headings and repeated explanations. Finish with exactly one line: #### <number>.",
+        "demo_ids": [
+          5,
+          9
+        ]
+      },
+      "decoding": "greedy",
+      "seed": 42,
+      "batch_size": 25,
+      "max_new_tokens": 256,
+      "dev": {
+        "examples": 100,
+        "accuracy": 0.25,
+        "strict_format_rate": 0.29,
+        "mean_input_tokens": 394.49,
+        "mean_output_tokens": 150.55,
+        "mean_generations": 1.0,
+        "length_stops": 26
+      }
+    },
+    "r2": {
+      "config": {
+        "instruction": "Solve finish by reasoning about requested quantity, including implicit items. For comparisons, count entities from stated pet-partners first. Let variables for unknowns, write relations, and solve. Restate the question to answer total vs. count vs. leftover. Check units and arithmetic. Stay concise, no tangents. Finish exactly '#### <number>'.",
+        "demo_ids": [
+          0,
+          7,
+          12
+        ]
+      },
+      "decoding": "greedy",
+      "seed": 42,
+      "batch_size": 25,
+      "max_new_tokens": 256,
+      "dev": {
+        "examples": 100,
+        "accuracy": 0.42,
+        "strict_format_rate": 0.36,
+        "mean_input_tokens": 483.49,
+        "mean_output_tokens": 148.83,
+        "mean_generations": 1.0,
+        "length_stops": 14
+      }
+    },
+    "r3": {
+      "config": {
+        "instruction": "Solve step by step but keep it short. Track only the quantity asked. For relational problems, assign a variable to the base entity, express others from it, and recompute; do not guess. Count implicit objects (legs, bills, groups). For 'how many remain', subtract and take the remainder, not the amount given away. Verify the final number matches the question. End with '#### <number>'.",
+        "demo_ids": [
+          0,
+          7,
+          12
+        ]
+      },
+      "decoding": "greedy",
+      "seed": 42,
+      "batch_size": 25,
+      "max_new_tokens": 256,
+      "dev": {
+        "examples": 100,
+        "accuracy": 0.45,
+        "strict_format_rate": 0.37,
+        "mean_input_tokens": 497.49,
+        "mean_output_tokens": 145.37,
+        "mean_generations": 1.0,
+        "length_stops": 15
+      }
+    },
+    "r4": {
+      "config": {
+        "instruction": "Solve step by step but keep it short. Track only the quantity asked. For relational problems, assign a variable to the base entity, express others from it, and recompute; do not guess. Count implicit objects (legs, bills, groups). For 'how many remain', subtract and take the remainder, not the amount given away. Verify the final number matches the question. End with '#### <number>'.",
+        "demo_ids": [
+          0,
+          7,
+          12
+        ]
+      },
+      "decoding": "adaptive",
+      "seed": 42,
+      "batch_size": 25,
+      "max_new_tokens": 256,
+      "dev": {
+        "examples": 100,
+        "accuracy": 0.33,
+        "strict_format_rate": 0.69,
+        "mean_input_tokens": 1467.67,
+        "mean_output_tokens": 476.88,
+        "mean_generations": 2.95,
+        "length_stops": 14
+      }
+    }
+  },
+  "evaluator_sha256": "9cbed4f5dd27ae4bcd6c2973e869c420f2da793f0cd1c48d043885f8650e4966"
+}

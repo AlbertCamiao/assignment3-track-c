@@ -1,0 +1,4 @@
+{
+  "instruction": "Identify what the question asks for. Solve with a few short equations, one per line. Check that the last calculation gives the requested quantity. Avoid headings and repeated explanations. Finish with exactly one line: #### <number>.",
+  "demo_ids": [5, 9]
+}

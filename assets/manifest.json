@@ -1,0 +1,160 @@
+{
+  "assets": [
+    {
+      "kind": "model",
+      "repo_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "root": "models/Qwen2.5-0.5B-Instruct",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/tree/7ae557604adf67be50417f59c2c2f167def9a775",
+      "files": [
+        {
+          "path": "models/Qwen2.5-0.5B-Instruct/LICENSE",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/LICENSE",
+          "size_bytes": 11343,
+          "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+          "verified_against": "Hugging Face Git blob SHA-1"
+        },
+        {
+          "path": "models/Qwen2.5-0.5B-Instruct/README.md",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/README.md",
+          "size_bytes": 4917,
+          "sha256": "b19c806a904db6dc878a0462e70b551f6b7ac78dfbb88c2eb966ca2b9109ae15",
+          "verified_against": "Hugging Face Git blob SHA-1"
+        },
+        {
+          "path": "models/Qwen2.5-0.5B-Instruct/config.json",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/config.json",
+          "size_bytes": 659,
+          "sha256": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+          "verified_against": "Hugging Face Git blob SHA-1"
+        },
+        {
+          "path": "models/Qwen2.5-0.5B-Instruct/generation_config.json",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/generation_config.json",
+          "size_bytes": 242,
+          "sha256": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+          "verified_against": "Hugging Face Git blob SHA-1"
+        },
+        {
+          "path": "models/Qwen2.5-0.5B-Instruct/merges.txt",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/merges.txt",
+          "size_bytes": 1671839,
+          "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+          "verified_against": "Hugging Face Git blob SHA-1"
+        },
+        {
+          "path": "models/Qwen2.5-0.5B-Instruct/model.safetensors",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/model.safetensors",
+          "size_bytes": 988097824,
+          "sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+          "verified_against": "Hugging Face LFS SHA-256"
+        },
+        {
+          "path": "models/Qwen2.5-0.5B-Instruct/tokenizer.json",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer.json",
+          "size_bytes": 7031645,
+          "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "verified_against": "Hugging Face Git blob SHA-1"
+        },
+        {
+          "path": "models/Qwen2.5-0.5B-Instruct/tokenizer_config.json",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer_config.json",
+          "size_bytes": 7305,
+          "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+          "verified_against": "Hugging Face Git blob SHA-1"
+        },
+        {
+          "path": "models/Qwen2.5-0.5B-Instruct/vocab.json",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/vocab.json",
+          "size_bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "verified_against": "Hugging Face Git blob SHA-1"
+        }
+      ]
+    },
+    {
+      "kind": "dataset",
+      "repo_id": "openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "root": "datasets/gsm8k",
+      "url": "https://huggingface.co/datasets/openai/gsm8k/tree/740312add88f781978c0658806c59bc2815b9866",
+      "files": [
+        {
+          "path": "datasets/gsm8k/README.md",
+          "url": "https://huggingface.co/datasets/openai/gsm8k/resolve/740312add88f781978c0658806c59bc2815b9866/README.md",
+          "size_bytes": 7935,
+          "sha256": "a17e882503578c9e324560630e31017617714ee025c87cf4fea6fd916895f3c1",
+          "verified_against": "Hugging Face Git blob SHA-1"
+        },
+        {
+          "path": "datasets/gsm8k/eval.yaml",
+          "url": "https://huggingface.co/datasets/openai/gsm8k/resolve/740312add88f781978c0658806c59bc2815b9866/eval.yaml",
+          "size_bytes": 920,
+          "sha256": "a115b103292f0d24a1483de6b5eac826292bd6c66f7f9f8fc31ffbc560260984",
+          "verified_against": "Hugging Face Git blob SHA-1"
+        },
+        {
+          "path": "datasets/gsm8k/main/test-00000-of-00001.parquet",
+          "url": "https://huggingface.co/datasets/openai/gsm8k/resolve/740312add88f781978c0658806c59bc2815b9866/main/test-00000-of-00001.parquet",
+          "size_bytes": 419088,
+          "sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59",
+          "verified_against": "Hugging Face LFS SHA-256"
+        },
+        {
+          "path": "datasets/gsm8k/main/train-00000-of-00001.parquet",
+          "url": "https://huggingface.co/datasets/openai/gsm8k/resolve/740312add88f781978c0658806c59bc2815b9866/main/train-00000-of-00001.parquet",
+          "size_bytes": 2306545,
+          "sha256": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d",
+          "verified_against": "Hugging Face LFS SHA-256"
+        }
+      ]
+    },
+    {
+      "kind": "report_template",
+      "root": "report_template",
+      "source_archive": "../2026_NLP_course_Assignment_3_Template.zip",
+      "files": [
+        {
+          "path": "report_template/fancyhdr.sty",
+          "size_bytes": 20521,
+          "sha256": "b56ec4434b9f4607529a4b23dc68ad8d4b94f1f631c8cddaf7da78140d53a5ea"
+        },
+        {
+          "path": "report_template/iclr2024_conference.bib",
+          "size_bytes": 31283,
+          "sha256": "a261d84265d5333ab40aa13fe39d38f173c39c5133c2d556ffdcfa75e1bd8182"
+        },
+        {
+          "path": "report_template/iclr2024_conference.bst",
+          "size_bytes": 26973,
+          "sha256": "2d67552db7ed38ccfccb5957b52f95656e25c249724761d3cf5f7922ad1844c5"
+        },
+        {
+          "path": "report_template/iclr2024_conference.sty",
+          "size_bytes": 9171,
+          "sha256": "493b3ae56e4cea9243bdfcfc2438768e03674a57b8ffb1fc03987516ae2b1d35"
+        },
+        {
+          "path": "report_template/main.pdf",
+          "size_bytes": 159582,
+          "sha256": "88758e1e0542ae5cec5b9c29eb61cd224fc42ee32ee4f16488a3fe56cbf8b2de"
+        },
+        {
+          "path": "report_template/main.tex",
+          "size_bytes": 10549,
+          "sha256": "3265cb6e05a5cfc9dc058939756f85b5fd873e8e542a96e6d07e7ca84bf9eaba"
+        },
+        {
+          "path": "report_template/math_commands.tex",
+          "size_bytes": 12284,
+          "sha256": "90473c4d0542070db244cea73ef962d6cddc5b2a746757e6a40ddf5fdfb90ba9"
+        },
+        {
+          "path": "report_template/natbib.sty",
+          "size_bytes": 45154,
+          "sha256": "88bc70c0e48461934cab5b2accef06b74a8b3ac45ad03ccd3f2a6b7e0d6d530d"
+        }
+      ]
+    }
+  ]
+}
